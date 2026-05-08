@@ -1,0 +1,86 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{fancyhdr}
+
+% Header and Footer
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{Agreement ID: DEV-2026-001}
+\lhead{Software Development Agreement}
+\rfoot{Page \thepage}
+
+% Title Formatting
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
+
+\begin{document}
+
+\begin{center}
+ {\huge \textbf{Software Development Agreement}} \\
+ \vspace{0.2cm}
+ {\large Professional Services Contract}
+\end{center}
+
+\vspace{1cm}
+
+\section{Agreement Details}
+\begin{description}[style=multiline,leftmargin=4cm,font=\bfseries]
+ \item[Reference Number:] DEV-2026-001
+ \item[Effective Date:] May 8, 2026
+ \item[Lead Developer:] Achraf Ouazzani \\ Shanghai, China
+ \item[Client:] Aya
+\end{description}
+
+\section{Project Scope \& Deliverables}
+The Developer agrees to design and develop a custom iOS Application. The project consists of the following eight (8) functional modules:
+
+\begin{enumerate}[label=\textbf{Module \arabic*:}, leftmargin=2.5cm]
+ \item \textbf{Authentication} -- Secure Login and Registration interfaces.
+ \item \textbf{Onboarding Logic} -- Dietary preferences (Halal, Vegan, etc.) and Allergy profiles.
+ \item \textbf{Subscription Management UI} -- Interface for tiered service plans (\$12--15/mo and \$20/mo).
+ \item \textbf{Macro-Nutrient Tracking} -- User entry system for Calories, Proteins, and Fats.
+ \item \textbf{Processing Confirmation} -- "Meal Ready" system status notification screen.
+ \item \textbf{Recipe Visualization} -- Detailed recipe view with high-resolution image support.
+ \item \textbf{Data Persistence} -- User-specific "Favorite Recipes" storage and management.
+ \item \textbf{User Profile} -- Personal account management and application settings.
+\end{enumerate}
+
+\textit{*Note: External payment gateway processing and third-party AI API subscription costs are not covered under this base development agreement.}
+
+\section{Financial Terms \& Milestones}
+The total fixed fee for the project is \textbf{900 MAD (Net)}. The Client agrees to cover all international transaction, transfer, and currency exchange fees.
+
+\begin{itemize}
+ \item \textbf{Initial Milestone (35\%): 315 MAD.} Due upon execution of this contract. This deposit is non-refundable and serves as the initiation fee for development.
+ \item \textbf{Final Milestone (65\%): 585 MAD.} Payable upon project completion and prior to the delivery of source code or App Store deployment.
+\end{itemize}
+
+\section{Technical Provisions}
+\begin{itemize}
+ \item \textbf{Revision Policy:} Includes two (2) iterations of minor UI/UX modifications. Further adjustments constitute a change in scope and will be billed separately.
+ \item \textbf{Resource Supply:} The Client is responsible for providing all graphical assets, branding, and text content.
+ \item \textbf{Infrastructure:} Apple Developer Program fees (\$99 USD) and any cloud hosting costs are the sole responsibility of the Client.
+\end{itemize}
+
+\section{Intellectual Property}
+The Developer retains all legal title, rights, and interest in the software and source code until the final balance (585 MAD) is settled in full. Full ownership is transferred to the Client immediately upon final payment confirmation.
+
+\vspace{2cm}
+
+\begin{minipage}{0.45\textwidth}
+ \rule{6cm}{0.4pt} \\
+ \textbf{Achraf Ouazzani} \\
+ Lead Developer
+\end{minipage}
+\hfill
+\begin{minipage}{0.45\textwidth}
+ \rule{6cm}{0.4pt} \\
+ \textbf{Aya} \\
+ Client
+\end{minipage}
+
+\end{document}
